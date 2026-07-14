@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오셀로</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game">
+    <h1>오셀로</h1>
+
+    <div class="status-bar">
+      <div class="score">
+        <span class="disc black"></span> <span id="black-count">2</span>
+        &nbsp;:&nbsp;
+        <span id="white-count">2</span> <span class="disc white"></span>
+      </div>
+      <div id="turn-indicator">흑돌 차례</div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <p id="message" class="message" hidden></p>
+
+    <button id="restart-btn">다시 시작</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
